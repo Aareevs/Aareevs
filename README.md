@@ -22,6 +22,7 @@ Second-year engineering undergraduate, full-stack developer, and UI/UX designer 
 
 - **Venture** — Working on and am the Co-founder, CTO & CMO at $\small\textsf{\textbf{fix\color{#FD5803}karu}}$
 - **Core Focus** — Full-Stack Development, DSA & Interface Engineering
+- **Open Source** — Contributed to core language repositories including Rust, Go & Python
 - **Current Stack** — Building with Go, Rust, PostGRES and modern web architectures with TypeScript & JavaScript
 - **Future Roadmap** — Exploring applied Artificial Intelligence & Business with an interest to explore robotics in the future
 
@@ -98,6 +99,66 @@ Second-year engineering undergraduate, full-stack developer, and UI/UX designer 
       </p>
     </td>
   </tr>
+</table>
+
+<br/>
+
+---
+
+## Open Source Contributions
+
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="30%">Repository</th>
+      <th align="left" width="50%">Contribution</th>
+      <th align="center" width="20%">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/rust-lang/rust-analyzer">
+          <img src="https://github.com/rust-lang.png?size=40" width="20" height="20" valign="middle" alt="rust-lang" />&nbsp;
+          <b>rust-lang/rust-analyzer</b>
+        </a>
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/rust-lang/rust-analyzer/pull/23558">#23558</a>: Streamlined Explorer welcome view in VS Code extension
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="Merged" />
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/golang/go">
+          <img src="https://github.com/golang.png?size=40" width="20" height="20" valign="middle" alt="golang" />&nbsp;
+          <b>golang/go</b>
+        </a>
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/golang/go/pull/83049">#83049</a>: <code>os</code>: make <code>Root.OpenFile</code> honor <code>O_NOFOLLOW</code>
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://img.shields.io/badge/Under%20Review-238636?style=flat-square&logo=github&logoColor=white" alt="Under Review" />
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/python/cpython">
+          <img src="https://github.com/python.png?size=40" width="20" height="20" valign="middle" alt="python" />&nbsp;
+          <b>python/cpython</b>
+        </a>
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/python/cpython/pull/161878">#161878</a>: <code>xml.etree</code>: fix <code>itertext()</code> skipping QName tags
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://img.shields.io/badge/Under%20Review-238636?style=flat-square&logo=github&logoColor=white" alt="Under Review" />
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 <br/>

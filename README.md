@@ -62,17 +62,18 @@ Second-year engineering undergraduate, full-stack developer, and UI/UX designer 
       <p>
         <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
         <img src="https://img.shields.io/badge/-MCP-7C3AED?style=flat-square&logo=anthropic&logoColor=white" />
+        <a href="https://github.com/Aareevs/Kestrel-CLI/releases/latest"><img src="https://img.shields.io/github/v/release/Aareevs/Kestrel-CLI?style=flat-square&label=Release&color=ff7a3d&labelColor=0e0e10" alt="Latest Release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>
         <a href="https://github.com/Aareevs/Nyx">Nyx</a> &nbsp;<a href="https://github.com/Aareevs/Nyx/releases/latest" title="Download Release">↗</a>
       </h3>
-      <p>Native macOS menu bar utility and Dynamic Island for Apple Silicon with modular widget architecture.</p>
+      <p>Native macOS menu bar utility and Dynamic Island for Apple Silicon with modular widget architecture. Use now!</p>
       <p>
         <img src="https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white" />
-        <a href="https://github.com/Aareevs/Nyx/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-2ea043?style=flat-square" alt="Release v1.0.0" /></a>
+        <a href="https://github.com/Aareevs/Nyx/releases/latest"><img src="https://img.shields.io/github/v/release/Aareevs/Nyx?style=flat-square&label=Release&color=FDF6EA&labelColor=17161A" alt="Latest Release" /></a>
       </p>
     </td>
   </tr>
@@ -177,21 +178,29 @@ Second-year engineering undergraduate, full-stack developer, and UI/UX designer 
 
 ---
 
-### **GitHub Stats**
+### **Coding Stats**
 
 <div align="center">
   <table border="0">
     <tr>
-      <td>
+      <td align="center">
         <img src="https://github-readme-stats-pi-six.vercel.app/api?username=Aareevs&show_icons=true&bg_color=0d1117&title_color=E23636&text_color=ffffff&icon_color=004DAA&border_color=E23636&rank_icon=github&count_private=true&include_all_commits=true" height="190" alt="GitHub Stats" />
       </td>
-      <td>
+      <td align="center">
         <img src="https://github-readme-stats-pi-six.vercel.app/api/top-langs/?username=Aareevs&layout=compact&bg_color=0d1117&title_color=E23636&text_color=ffffff&icon_color=004DAA&border_color=E23636&hide_border=true&langs_count=10" height="190" alt="Top Languages" />
       </td>
     </tr>
+    <tr>
+      <td align="center">
+        <img src="https://streak-stats.demolab.com/?user=Aareevs&theme=dark&background=0d1117&hide_border=true&ring=38bdf8&fire=fd5803&currStreakLabel=ffffff&timezone=Asia/Kolkata" height="190" alt="GitHub Streak" />
+      </td>
+      <td align="center">
+        <a href="https://leetcode.com/u/Aareev/" target="_blank">
+          <img src="https://leetcard.jacoblin.cool/Aareev?colors=0d1117,21262d,ffffff,8b949e,E23636,1CBABA,FFB700,F63737&font=Ubuntu&border=0" height="190" alt="LeetCode Stats" />
+        </a>
+      </td>
+    </tr>
   </table>
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=Aareevs&theme=dark&background=0d1117&hide_border=true&ring=38bdf8&fire=fd5803&currStreakLabel=ffffff&timezone=Asia/Kolkata" alt="GitHub Streak" />
 </div>
 
 ---
